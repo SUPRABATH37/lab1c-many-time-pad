@@ -1,1 +1,1 @@
-# lab1c-many-time-pad
+# Crypto labs
